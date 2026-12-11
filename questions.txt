@@ -1,0 +1,30 @@
+Search|1|Which search algorithm uses a FIFO queue?|BFS;DFS;A*;Hill climbing
+Search|1|Which data structure does DFS use?|Stack;Queue;Heap;Hash table
+Search|2|Which search is guaranteed to find the shallowest goal first?|BFS;DFS;Hill climbing;Random walk
+Search|2|Is A* optimal when its heuristic is admissible?|Yes;No;Only on trees;Never
+Search|3|What is the evaluation function of A*?|f(n) = g(n) + h(n);f(n) = h(n);f(n) = g(n) - h(n);f(n) = g(n) * h(n)
+Search|3|A heuristic is admissible if it...|Never overestimates the true cost;Always overestimates;Is always zero;Is random
+Logic|1|What is the value of True AND False?|False;True;Null;Undefined
+Logic|1|Modus ponens infers B from...|A and A implies B;B implies A;Not A;A or B
+Logic|2|Which of these is a component of a CSP?|Variables;Neurons;Epochs;Kernels
+Logic|2|Backtracking in a CSP means...|Undoing an assignment on conflict;Random restart;Sorting the data;Adding noise
+Logic|3|Arc consistency prunes...|Domain values;Tree edges;Weights;Layers
+Logic|3|Forward checking...|Removes conflicting values from neighbours' domains;Trains a model;Mutates genes;Sorts the queue
+Machine Learning|1|Supervised learning needs...|Labelled data;No data;Only rewards;Only clusters
+Machine Learning|1|Which of these is a classification algorithm?|KNN;K-means;PCA;Apriori
+Machine Learning|2|Overfitting means the model is...|Good on training data but poor on test data;Poor on both;Good on test data only;Very fast
+Machine Learning|2|A confusion matrix shows...|Correct and wrong predictions per class;Weights;The loss curve;Feature names
+Machine Learning|3|Which technique helps reduce overfitting?|Regularization;Adding more layers;Using less data;A higher learning rate
+Machine Learning|3|Naive Bayes assumes features are...|Conditionally independent;Identical;Strongly correlated;Linear
+Optimization|1|A genetic algorithm is inspired by...|Natural selection;Gravity;Thermodynamics;Graph theory
+Optimization|1|A fitness function measures...|Solution quality;Population size;Mutation rate;Run time
+Optimization|2|What does crossover do?|Combines parents to make children;Deletes genes;Sorts the population;Stops the algorithm
+Optimization|2|What is the purpose of mutation?|Maintain diversity;Increase population size;Lower fitness;Copy the parent
+Optimization|3|What is the main weakness of hill climbing?|Getting stuck in local optima;Memory use;Needing labels;Slow crossover
+Optimization|3|Simulated annealing accepts worse moves with a probability that...|Decreases as temperature drops;Increases over time;Is always zero;Is always one
+Neural Networks|1|What is the basic unit of a neural network?|Neuron;Decision node;Gate array;Kernel
+Neural Networks|1|An activation function adds...|Non-linearity;Memory;Labels;Noise
+Neural Networks|2|Backpropagation computes...|Gradients;Labels;Clusters;Rules
+Neural Networks|2|The learning rate controls...|The step size of weight updates;Number of layers;Dataset size;Number of classes
+Neural Networks|3|The vanishing gradient problem mainly affects...|Deep networks with sigmoid activations;KNN;Decision trees;Apriori
+Neural Networks|3|ReLU(x) for x < 0 equals...|0;x;-x;1
